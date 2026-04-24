@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "skills": {
+    "marimo-notebook": {
+      "source": "/home/brojonat/projects/llmsrules/skills",
+      "sourceType": "local",
+      "computedHash": "1c644f84429f3364d6f7b659ab290f3a6a71049f072bd3d11a0420d116bca466"
+    },
+    "marimo-pair": {
+      "source": "marimo-team/marimo-pair",
+      "sourceType": "github",
+      "computedHash": "c6d46d7718989c44cb08b6efc6890654d1e7dd5732a98e34ada40954dcba1624"
+    },
+    "python-cli": {
+      "source": "/home/brojonat/projects/llmsrules/skills",
+      "sourceType": "local",
+      "computedHash": "7f37b04e607c9802288ee450e07aa5a17db5638c37691e20f5eb2d853d800269"
+    },
+    "sqlite": {
+      "source": "/home/brojonat/projects/llmsrules/skills",
+      "sourceType": "local",
+      "computedHash": "092f78a7808cc25095ef4ff4cf812bc4aa203bdc49a8fef0330d0e2ed9b61011"
+    }
+  }
+}
